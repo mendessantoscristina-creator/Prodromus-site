@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" role="img" aria-labelledby="solT solD" font-family="DM Sans, Arial, sans-serif">
+  <title id="solT">The PRODROMUS solution</title>
+  <desc id="solD">A wearable (Fitbit) connects by Bluetooth or Wi-Fi to the smartphone application for participants. The smartphone application and the web application for healthcare professionals connect over the internet to each other and to a secure data repository.</desc>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#85A7D4"/></marker>
+    <style>
+      .box{fill:#fff;stroke:#d6dfec;stroke-width:1.5}
+      .ttl{font-size:22px;font-weight:600;fill:#261E60}
+      .sub{font-size:15.5px;fill:#585f70}
+      .ln{stroke:#85A7D4;stroke-width:3;fill:none}
+      .flow{stroke:#6ffcdd;stroke-width:3;fill:none;stroke-dasharray:6 14;animation:fl 1.6s linear infinite}
+      .pill{fill:#D1EBE8}
+      .pt{font-size:14px;font-weight:600;fill:#261E60}
+      .ic{fill:#261E60}
+      @keyframes fl{to{stroke-dashoffset:-40}}
+      @media (prefers-reduced-motion:reduce){.flow{animation:none}}
+    </style>
+  </defs>
+  <!-- connectors -->
+  <path class="ln" d="M292 165H430" marker-start="url(#ah)" marker-end="url(#ah)"/><path class="flow" d="M300 165H422"/>
+  <path class="ln" d="M770 165H908" marker-start="url(#ah)" marker-end="url(#ah)"/><path class="flow" d="M778 165H900"/>
+  <path class="ln" d="M600 268V350H1030V268"  marker-start="url(#ah)" marker-end="url(#ah)"/>
+  <path class="ln" d="M815 350V398" marker-end="url(#ah)"/><path class="flow" d="M815 352V392"/>
+  <rect class="pill" x="300" y="122" width="122" height="26" rx="13"/><text class="pt" x="361" y="140" text-anchor="middle" font-size="13">Bluetooth/Wi-Fi</text>
+  <rect class="pill" x="789" y="126" width="100" height="28" rx="14"/><text class="pt" x="839" y="145" text-anchor="middle">Internet</text>
+  <rect class="pill" x="645" y="364" width="100" height="28" rx="14"/><text class="pt" x="695" y="383" text-anchor="middle">Internet</text>
+  <!-- wearable -->
+  <rect class="box" x="40" y="60" width="252" height="208" rx="16"/>
+  <text class="ttl" x="166" y="104" text-anchor="middle">Wearable</text>
+  <g transform="translate(166 160)"><rect class="ic" x="-11" y="-38" width="22" height="16" rx="4"/><rect class="ic" x="-11" y="22" width="22" height="16" rx="4"/><circle r="25" fill="none" stroke="#261E60" stroke-width="6"/></g>
+  <text class="sub" x="166" y="236" text-anchor="middle">Fitbit</text>
+  <!-- smartphone -->
+  <rect class="box" x="430" y="60" width="340" height="208" rx="16"/>
+  <text class="ttl" x="600" y="104" text-anchor="middle">Smartphone application</text>
+  <g transform="translate(600 160)"><rect x="-20" y="-36" width="40" height="72" rx="7" fill="none" stroke="#261E60" stroke-width="5"/><rect class="ic" x="-6" y="-31" width="12" height="3" rx="1.5"/><circle class="ic" cx="0" cy="28" r="3"/></g>
+  <text class="sub" x="600" y="226" text-anchor="middle">For participants</text>
+  <text class="sub" x="600" y="248" text-anchor="middle">Android and iOS</text>
+  <!-- web app -->
+  <rect class="box" x="908" y="60" width="252" height="208" rx="16"/>
+  <text class="ttl" x="1034" y="104" text-anchor="middle">Web application</text>
+  <g transform="translate(1034 156)"><rect x="-34" y="-26" width="68" height="44" rx="5" fill="none" stroke="#261E60" stroke-width="5"/><rect class="ic" x="-5" y="18" width="10" height="10"/><rect class="ic" x="-18" y="27" width="36" height="5" rx="2"/></g>
+  <text class="sub" x="1034" y="226" text-anchor="middle">For healthcare</text>
+  <text class="sub" x="1034" y="248" text-anchor="middle">professionals</text>
+  <!-- repository -->
+  <rect class="box" x="689" y="400" width="252" height="132" rx="16"/>
+  <g transform="translate(815 448)" fill="none" stroke="#261E60" stroke-width="5"><ellipse cx="0" cy="-20" rx="24" ry="8"/><path d="M-24 -20V20C-24 25 24 25 24 20V-20"/><path d="M-24 0C-24 5 24 5 24 0"/></g>
+  <text class="ttl" x="815" y="508" text-anchor="middle">Data repository</text>
+</svg>
